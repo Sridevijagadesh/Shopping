@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="Style.css" />
+    <title>Shopping</title>
+  </head>
+  <body>
+    <div class="header">
+      <div class="logo">
+        <h1>Shopping</h1>
+      </div>
+      <div class="search">
+        <input type="text" class="search-bar" onkeypress="searchBar()" />
+        <div>
+          <button onclick="searchBar()">search</button>
+        </div>
+      </div>
+      <ul>
+        <li>Home</li>
+        <li>Wishlist</li>
+        <a href="cart.html"
+          ><li>Cart<span class="count-cart">0</span></li></a
+        >
+      </ul>
+    </div>
+
+    <div class="container"></div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
